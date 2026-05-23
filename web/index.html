@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satellite Analysis Chat</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div>
+        <h1>Satellite Analysis Chat</h1>
+        <p>Demo satellite intelligence assistant</p>
+      </div>
+    </header>
+
+    <main class="chat-page">
+      <section class="chat-window">
+        <div id="messages" class="messages"></div>
+      </section>
+
+      <section class="input-panel">
+        <div class="input-wrapper">
+          <textarea id="messageInput" placeholder="例: 八王子市の2020年から2024年の植生変化を見たい"></textarea>
+          <button id="sendButton" type="button">Send</button>
+        </div>
+        <div id="errorMessage" class="error-message"></div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
